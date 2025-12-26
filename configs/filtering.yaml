@@ -1,0 +1,5 @@
+max_rmsd: 2.0
+max_clash_score: 5.0
+ramachandran_outlier_pct: 1.0
+gnina_delta_g_threshold: -8.0
+dpp4_delta_g_threshold: -6.0
