@@ -1,0 +1,17 @@
+defaults:
+  - simulation: simulation
+  - filtering: filtering
+
+mode: stub
+dry_run: false
+output_dir: outputs
+target_name: FAP
+
+resources:
+  max_gpu_temp_c: 80
+  max_gpu_power_w: 200
+  poll_interval_s: 5
+  backoff_s: 30
+
+logging:
+  level: INFO
