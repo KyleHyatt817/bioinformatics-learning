@@ -1,0 +1,6 @@
+total_time_ns: 100
+replicas: 2
+ph_conditions:
+  - 6.5
+  - 7.4
+timestep_fs: 2
